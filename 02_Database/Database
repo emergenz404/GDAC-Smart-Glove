@@ -1,1 +1,11 @@
+DATABASE NOT APPLICABLE
 
+Project: GDAC Smart Glove (Assist Glove)
+
+The GDAC Smart Glove prototype does not utilize an external or relational database management system.
+
+System configuration, including communication phrases and finger trigger thresholds, is stored in the ESP32 microcontroller's internal non-volatile storage (NVS) through the Arduino Preferences library.
+
+Communication history is maintained locally within the connected web browser and is not stored in a centralized database.
+
+Therefore, no database files, SQL scripts, or database schema are applicable to this project.
